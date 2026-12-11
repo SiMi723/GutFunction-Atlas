@@ -1,0 +1,18 @@
+{
+  "study_name": "YachidaS_2019",
+  "curatedMetagenomicData_version": "3.22.0",
+  "n_study_total_samples": 616,
+  "n_eligible_samples": 504,
+  "n_unique_subjects": 504,
+  "condition_counts": {
+    "control": 246,
+    "CRC": 258
+  },
+  "n_taxonomy_features": 714,
+  "n_pathway_features": 31291,
+  "taxonomy_sample_sum_range": [92.4101, 100.0001],
+  "pathway_sample_sum_range": [1.4439, 2.0228],
+  "ids_identical_across_modalities": true,
+  "no_duplicate_samples": true,
+  "no_na_in_abundances": true
+}

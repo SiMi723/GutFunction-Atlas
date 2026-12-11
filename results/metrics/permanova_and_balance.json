@@ -1,0 +1,39 @@
+{
+  "taxonomy_aitchison": {
+    "n_samples": 504,
+    "n_groups": 2,
+    "pseudo_F": 2.7922231076992055,
+    "R2": 0.005531430517112928,
+    "p_value": 0.001,
+    "n_permutations": 999
+  },
+  "pathway_aitchison": {
+    "n_samples": 504,
+    "n_groups": 2,
+    "pseudo_F": 1.076655922005893,
+    "R2": 0.0021401428774958137,
+    "p_value": 0.292,
+    "n_permutations": 999
+  },
+  "taxonomy_braycurtis": {
+    "n_samples": 504,
+    "n_groups": 2,
+    "pseudo_F": 2.2930202905229926,
+    "R2": 0.0045469998557624,
+    "p_value": 0.006,
+    "n_permutations": 999
+  },
+  "pathway_braycurtis": {
+    "n_samples": 504,
+    "n_groups": 2,
+    "pseudo_F": 1.3792599300775448,
+    "R2": 0.0027400015055628877,
+    "p_value": 0.188,
+    "n_permutations": 999
+  },
+  "covariate_balance": {
+    "age_mannwhitney_p": 0.39378726263521735,
+    "bmi_mannwhitney_p": 0.1907068720275974,
+    "gender_chi2_p": 0.04659716138001241
+  }
+}

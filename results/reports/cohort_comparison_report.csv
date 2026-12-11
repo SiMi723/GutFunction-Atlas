@@ -1,0 +1,14 @@
+study_name,body_site,n_samples,n_unique_subjects,repeated_measures,subject_condition_dist,subject_disease_dist,pct_age_nonmissing,pct_gender_nonmissing,pct_bmi_nonmissing,pct_antibiotics_nonmissing,countries,age_categories,has_relative_abundance,has_pathway_abundance
+YachidaS_2019,stool,616,616,FALSE,adenoma:67; carcinoma_surgery_history:40; control:251; CRC:258,CRC:258; healthy:246; adenoma:67; carcinoma_surgery_history:40; few_polyps:5,100,100,99.8,0,JPN,"senior,adult",TRUE,TRUE
+NielsenHB_2014,stool,396,318,TRUE,control:236; IBD:82,healthy:236; IBD:82,100,100,100,55.7,"DNK,ESP","adult,senior",TRUE,TRUE
+HMP_2019_ibdmdb,stool,1627,130,TRUE,control:27; IBD:103,IBD:103; healthy:27,95.4,100,63.1,100,USA,"adult,senior,child,schoolage",TRUE,TRUE
+VilaAV_2018,stool,355,355,FALSE,IBD:355,IBD:355,0,100,0,0,NLD,adult,TRUE,TRUE
+JieZ_2017,stool,385,385,FALSE,ACVD:214; control:171,ACVD:214; healthy:171,98.2,98.7,81.3,100,CHN,"adult,senior",TRUE,TRUE
+QinJ_2012,stool,363,363,FALSE,control:174; T2D:170; NA:19,healthy:193; T2D:170,94.8,94.8,94.8,100,CHN,"adult,senior,schoolage",TRUE,TRUE
+QinN_2014,stool,237,237,FALSE,cirrhosis:123; control:114,healthy:114; ascites;cirrhosis;hepatitis:55; cirrhosis;hepatitis:43; ascites;cirrhosis:9; cirrhosis:9,100,100,100,100,CHN,"adult,senior,schoolage",TRUE,TRUE
+MetaCardis_2020_a,stool,1831,1831,FALSE,CAD:269; control:642; HF:95; IGT:275; T2D:550,T2D:549; MS:365; IGT;MS:266; healthy:234; CAD;T2D:184,71.9,71.9,71.5,94.3,"FRA,DEU,DNK","adult,senior",TRUE,TRUE
+WirbelJ_2018,stool,125,125,FALSE,control:65; CRC:60,healthy:65; CRC:60,100,100,100,0,DEU,"adult,senior",TRUE,TRUE
+ZellerG_2014,stool,156,156,FALSE,adenoma:42; control:61; CRC:53,healthy:61; CRC:53; adenoma:42,100,100,96.8,0,FRA,"adult,senior",TRUE,TRUE
+ZhuF_2020,stool,171,171,FALSE,control:81; schizophrenia:90,schizophrenia:90; healthy:81,100,100,100,100,CHN,"adult,schoolage",TRUE,TRUE
+RubelMA_2020,stool,175,175,FALSE,control:86; STH:89,STH:89; healthy:86,100,100,100,100,CMR,"schoolage,child,adult,senior",TRUE,TRUE
+IjazUZ_2017,stool,94,50,TRUE,control:38; IBD:12,healthy:38; IBD:12,98,22,0,100,GBR,"child,schoolage,adult",TRUE,TRUE

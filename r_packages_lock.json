@@ -1,0 +1,711 @@
+{
+  "R_version": "R version 4.6.2 (2026-10-29 ucrt)",
+  "Bioconductor_version": "3.24",
+  "packages": [
+    {
+      "Package": "abind",
+      "Version": "1.4-8",
+      "_row": "abind"
+    },
+    {
+      "Package": "AnnotationDbi",
+      "Version": "1.76.1",
+      "_row": "AnnotationDbi"
+    },
+    {
+      "Package": "AnnotationHub",
+      "Version": "4.4.0",
+      "_row": "AnnotationHub"
+    },
+    {
+      "Package": "ape",
+      "Version": "5.8-1",
+      "_row": "ape"
+    },
+    {
+      "Package": "askpass",
+      "Version": "1.2.1",
+      "_row": "askpass"
+    },
+    {
+      "Package": "assorthead",
+      "Version": "1.8.0",
+      "_row": "assorthead"
+    },
+    {
+      "Package": "beachmat",
+      "Version": "2.30.0",
+      "_row": "beachmat"
+    },
+    {
+      "Package": "beeswarm",
+      "Version": "0.4.0",
+      "_row": "beeswarm"
+    },
+    {
+      "Package": "BH",
+      "Version": "1.90.0-1",
+      "_row": "BH"
+    },
+    {
+      "Package": "Biobase",
+      "Version": "2.74.1",
+      "_row": "Biobase"
+    },
+    {
+      "Package": "BiocBaseUtils",
+      "Version": "1.16.0",
+      "_row": "BiocBaseUtils"
+    },
+    {
+      "Package": "BiocFileCache",
+      "Version": "3.4.0",
+      "_row": "BiocFileCache"
+    },
+    {
+      "Package": "BiocGenerics",
+      "Version": "0.60.1",
+      "_row": "BiocGenerics"
+    },
+    {
+      "Package": "BiocManager",
+      "Version": "1.30.27",
+      "_row": "BiocManager"
+    },
+    {
+      "Package": "BiocNeighbors",
+      "Version": "2.8.0",
+      "_row": "BiocNeighbors"
+    },
+    {
+      "Package": "BiocParallel",
+      "Version": "1.48.0",
+      "_row": "BiocParallel"
+    },
+    {
+      "Package": "BiocSingular",
+      "Version": "1.30.0",
+      "_row": "BiocSingular"
+    },
+    {
+      "Package": "BiocVersion",
+      "Version": "3.24.0",
+      "_row": "BiocVersion"
+    },
+    {
+      "Package": "Biostrings",
+      "Version": "2.82.0",
+      "_row": "Biostrings"
+    },
+    {
+      "Package": "bit",
+      "Version": "4.6.0",
+      "_row": "bit"
+    },
+    {
+      "Package": "bit64",
+      "Version": "4.8.6",
+      "_row": "bit64"
+    },
+    {
+      "Package": "blob",
+      "Version": "1.3.0",
+      "_row": "blob"
+    },
+    {
+      "Package": "bluster",
+      "Version": "1.24.0",
+      "_row": "bluster"
+    },
+    {
+      "Package": "cachem",
+      "Version": "1.1.0",
+      "_row": "cachem"
+    },
+    {
+      "Package": "cli",
+      "Version": "3.6.6",
+      "_row": "cli"
+    },
+    {
+      "Package": "clipr",
+      "Version": "0.8.1",
+      "_row": "clipr"
+    },
+    {
+      "Package": "cpp11",
+      "Version": "0.5.5",
+      "_row": "cpp11"
+    },
+    {
+      "Package": "crayon",
+      "Version": "1.5.3",
+      "_row": "crayon"
+    },
+    {
+      "Package": "curatedMetagenomicData",
+      "Version": "3.22.0",
+      "_row": "curatedMetagenomicData"
+    },
+    {
+      "Package": "curl",
+      "Version": "8.2.0",
+      "_row": "curl"
+    },
+    {
+      "Package": "DBI",
+      "Version": "1.4.0",
+      "_row": "DBI"
+    },
+    {
+      "Package": "dbplyr",
+      "Version": "2.6.0",
+      "_row": "dbplyr"
+    },
+    {
+      "Package": "DECIPHER",
+      "Version": "3.10.0",
+      "_row": "DECIPHER"
+    },
+    {
+      "Package": "decontam",
+      "Version": "1.34.0",
+      "_row": "decontam"
+    },
+    {
+      "Package": "DelayedArray",
+      "Version": "0.40.0",
+      "_row": "DelayedArray"
+    },
+    {
+      "Package": "DelayedMatrixStats",
+      "Version": "1.36.0",
+      "_row": "DelayedMatrixStats"
+    },
+    {
+      "Package": "digest",
+      "Version": "0.6.39",
+      "_row": "digest"
+    },
+    {
+      "Package": "DirichletMultinomial",
+      "Version": "1.56.0",
+      "_row": "DirichletMultinomial"
+    },
+    {
+      "Package": "dplyr",
+      "Version": "1.2.1",
+      "_row": "dplyr"
+    },
+    {
+      "Package": "dqrng",
+      "Version": "0.4.1",
+      "_row": "dqrng"
+    },
+    {
+      "Package": "ExperimentHub",
+      "Version": "3.4.0",
+      "_row": "ExperimentHub"
+    },
+    {
+      "Package": "farver",
+      "Version": "2.1.2",
+      "_row": "farver"
+    },
+    {
+      "Package": "fastmap",
+      "Version": "1.2.0",
+      "_row": "fastmap"
+    },
+    {
+      "Package": "filelock",
+      "Version": "1.0.3",
+      "_row": "filelock"
+    },
+    {
+      "Package": "FNN",
+      "Version": "1.1.4.1",
+      "_row": "FNN"
+    },
+    {
+      "Package": "formatR",
+      "Version": "1.14",
+      "_row": "formatR"
+    },
+    {
+      "Package": "fs",
+      "Version": "2.1.0",
+      "_row": "fs"
+    },
+    {
+      "Package": "futile.logger",
+      "Version": "1.4.9",
+      "_row": "futile.logger"
+    },
+    {
+      "Package": "futile.options",
+      "Version": "1.0.1",
+      "_row": "futile.options"
+    },
+    {
+      "Package": "generics",
+      "Version": "0.1.4",
+      "_row": "generics"
+    },
+    {
+      "Package": "GenomicRanges",
+      "Version": "1.66.0",
+      "_row": "GenomicRanges"
+    },
+    {
+      "Package": "ggbeeswarm",
+      "Version": "0.7.3",
+      "_row": "ggbeeswarm"
+    },
+    {
+      "Package": "ggplot2",
+      "Version": "4.0.5",
+      "_row": "ggplot2"
+    },
+    {
+      "Package": "ggrepel",
+      "Version": "0.9.8",
+      "_row": "ggrepel"
+    },
+    {
+      "Package": "glue",
+      "Version": "1.8.1",
+      "_row": "glue"
+    },
+    {
+      "Package": "gridExtra",
+      "Version": "2.3.1",
+      "_row": "gridExtra"
+    },
+    {
+      "Package": "gtable",
+      "Version": "0.3.6",
+      "_row": "gtable"
+    },
+    {
+      "Package": "hms",
+      "Version": "1.1.4",
+      "_row": "hms"
+    },
+    {
+      "Package": "httr",
+      "Version": "1.4.9",
+      "_row": "httr"
+    },
+    {
+      "Package": "httr2",
+      "Version": "1.3.0",
+      "_row": "httr2"
+    },
+    {
+      "Package": "igraph",
+      "Version": "2.3.4",
+      "_row": "igraph"
+    },
+    {
+      "Package": "IRanges",
+      "Version": "2.48.0",
+      "_row": "IRanges"
+    },
+    {
+      "Package": "irlba",
+      "Version": "2.4.1",
+      "_row": "irlba"
+    },
+    {
+      "Package": "isoband",
+      "Version": "0.3.0",
+      "_row": "isoband"
+    },
+    {
+      "Package": "jsonlite",
+      "Version": "2.0.0",
+      "_row": "jsonlite"
+    },
+    {
+      "Package": "KEGGREST",
+      "Version": "1.54.0",
+      "_row": "KEGGREST"
+    },
+    {
+      "Package": "labeling",
+      "Version": "0.4.3",
+      "_row": "labeling"
+    },
+    {
+      "Package": "lambda.r",
+      "Version": "1.2.6",
+      "_row": "lambda.r"
+    },
+    {
+      "Package": "lazyeval",
+      "Version": "0.2.3",
+      "_row": "lazyeval"
+    },
+    {
+      "Package": "lifecycle",
+      "Version": "1.0.5",
+      "_row": "lifecycle"
+    },
+    {
+      "Package": "magrittr",
+      "Version": "2.0.5",
+      "_row": "magrittr"
+    },
+    {
+      "Package": "MatrixGenerics",
+      "Version": "1.26.0",
+      "_row": "MatrixGenerics"
+    },
+    {
+      "Package": "matrixStats",
+      "Version": "1.5.0",
+      "_row": "matrixStats"
+    },
+    {
+      "Package": "memoise",
+      "Version": "2.0.1",
+      "_row": "memoise"
+    },
+    {
+      "Package": "mia",
+      "Version": "1.22.1",
+      "_row": "mia"
+    },
+    {
+      "Package": "mime",
+      "Version": "0.13",
+      "_row": "mime"
+    },
+    {
+      "Package": "MultiAssayExperiment",
+      "Version": "1.40.1",
+      "_row": "MultiAssayExperiment"
+    },
+    {
+      "Package": "openssl",
+      "Version": "3.0.0",
+      "_row": "openssl"
+    },
+    {
+      "Package": "permute",
+      "Version": "0.10-1",
+      "_row": "permute"
+    },
+    {
+      "Package": "pheatmap",
+      "Version": "1.0.13",
+      "_row": "pheatmap"
+    },
+    {
+      "Package": "pillar",
+      "Version": "1.11.1",
+      "_row": "pillar"
+    },
+    {
+      "Package": "pkgconfig",
+      "Version": "2.0.3",
+      "_row": "pkgconfig"
+    },
+    {
+      "Package": "plyr",
+      "Version": "1.8.9",
+      "_row": "plyr"
+    },
+    {
+      "Package": "png",
+      "Version": "0.1-9",
+      "_row": "png"
+    },
+    {
+      "Package": "prettyunits",
+      "Version": "1.2.0",
+      "_row": "prettyunits"
+    },
+    {
+      "Package": "progress",
+      "Version": "1.2.3",
+      "_row": "progress"
+    },
+    {
+      "Package": "purrr",
+      "Version": "1.2.2",
+      "_row": "purrr"
+    },
+    {
+      "Package": "R6",
+      "Version": "2.6.1",
+      "_row": "R6"
+    },
+    {
+      "Package": "rappdirs",
+      "Version": "0.3.4",
+      "_row": "rappdirs"
+    },
+    {
+      "Package": "rbibutils",
+      "Version": "2.4.1",
+      "_row": "rbibutils"
+    },
+    {
+      "Package": "RColorBrewer",
+      "Version": "1.1-3",
+      "_row": "RColorBrewer"
+    },
+    {
+      "Package": "Rcpp",
+      "Version": "1.1.2",
+      "_row": "Rcpp"
+    },
+    {
+      "Package": "RcppAnnoy",
+      "Version": "0.0.23",
+      "_row": "RcppAnnoy"
+    },
+    {
+      "Package": "RcppEigen",
+      "Version": "0.5.0.1-1",
+      "_row": "RcppEigen"
+    },
+    {
+      "Package": "RcppML",
+      "Version": "0.3.7.1",
+      "_row": "RcppML"
+    },
+    {
+      "Package": "RcppProgress",
+      "Version": "0.4.2",
+      "_row": "RcppProgress"
+    },
+    {
+      "Package": "Rdpack",
+      "Version": "2.6.6",
+      "_row": "Rdpack"
+    },
+    {
+      "Package": "readr",
+      "Version": "2.2.0",
+      "_row": "readr"
+    },
+    {
+      "Package": "renv",
+      "Version": "1.3.1",
+      "_row": "renv"
+    },
+    {
+      "Package": "reshape2",
+      "Version": "1.4.5",
+      "_row": "reshape2"
+    },
+    {
+      "Package": "rlang",
+      "Version": "1.3.0",
+      "_row": "rlang"
+    },
+    {
+      "Package": "RSpectra",
+      "Version": "0.16-2",
+      "_row": "RSpectra"
+    },
+    {
+      "Package": "RSQLite",
+      "Version": "3.54.1",
+      "_row": "RSQLite"
+    },
+    {
+      "Package": "rsvd",
+      "Version": "2.0.0",
+      "_row": "rsvd"
+    },
+    {
+      "Package": "Rtsne",
+      "Version": "0.17",
+      "_row": "Rtsne"
+    },
+    {
+      "Package": "S4Arrays",
+      "Version": "1.14.0",
+      "_row": "S4Arrays"
+    },
+    {
+      "Package": "S4Vectors",
+      "Version": "0.52.1",
+      "_row": "S4Vectors"
+    },
+    {
+      "Package": "S7",
+      "Version": "1.0.1",
+      "_row": "S7"
+    },
+    {
+      "Package": "ScaledMatrix",
+      "Version": "1.22.0",
+      "_row": "ScaledMatrix"
+    },
+    {
+      "Package": "scales",
+      "Version": "1.4.0",
+      "_row": "scales"
+    },
+    {
+      "Package": "scater",
+      "Version": "1.42.0",
+      "_row": "scater"
+    },
+    {
+      "Package": "scuttle",
+      "Version": "1.24.0",
+      "_row": "scuttle"
+    },
+    {
+      "Package": "Seqinfo",
+      "Version": "1.4.0",
+      "_row": "Seqinfo"
+    },
+    {
+      "Package": "SingleCellExperiment",
+      "Version": "1.36.0",
+      "_row": "SingleCellExperiment"
+    },
+    {
+      "Package": "sitmo",
+      "Version": "2.0.2",
+      "_row": "sitmo"
+    },
+    {
+      "Package": "snow",
+      "Version": "0.4-4",
+      "_row": "snow"
+    },
+    {
+      "Package": "SparseArray",
+      "Version": "1.14.0",
+      "_row": "SparseArray"
+    },
+    {
+      "Package": "sparseMatrixStats",
+      "Version": "1.26.0",
+      "_row": "sparseMatrixStats"
+    },
+    {
+      "Package": "stringi",
+      "Version": "1.8.9",
+      "_row": "stringi"
+    },
+    {
+      "Package": "stringr",
+      "Version": "1.6.0",
+      "_row": "stringr"
+    },
+    {
+      "Package": "SummarizedExperiment",
+      "Version": "1.44.0",
+      "_row": "SummarizedExperiment"
+    },
+    {
+      "Package": "sys",
+      "Version": "3.4.3",
+      "_row": "sys"
+    },
+    {
+      "Package": "tibble",
+      "Version": "3.3.1",
+      "_row": "tibble"
+    },
+    {
+      "Package": "tidyr",
+      "Version": "1.3.2",
+      "_row": "tidyr"
+    },
+    {
+      "Package": "tidyselect",
+      "Version": "1.2.1",
+      "_row": "tidyselect"
+    },
+    {
+      "Package": "tidytree",
+      "Version": "0.5.0",
+      "_row": "tidytree"
+    },
+    {
+      "Package": "treeio",
+      "Version": "1.38.0",
+      "_row": "treeio"
+    },
+    {
+      "Package": "TreeSummarizedExperiment",
+      "Version": "2.22.0",
+      "_row": "TreeSummarizedExperiment"
+    },
+    {
+      "Package": "tzdb",
+      "Version": "0.5.0",
+      "_row": "tzdb"
+    },
+    {
+      "Package": "utf8",
+      "Version": "1.2.6",
+      "_row": "utf8"
+    },
+    {
+      "Package": "uwot",
+      "Version": "0.2.5",
+      "_row": "uwot"
+    },
+    {
+      "Package": "vctrs",
+      "Version": "0.7.3",
+      "_row": "vctrs"
+    },
+    {
+      "Package": "vegan",
+      "Version": "2.7-8",
+      "_row": "vegan"
+    },
+    {
+      "Package": "vipor",
+      "Version": "0.4.7",
+      "_row": "vipor"
+    },
+    {
+      "Package": "viridis",
+      "Version": "0.6.5",
+      "_row": "viridis"
+    },
+    {
+      "Package": "viridisLite",
+      "Version": "0.4.3",
+      "_row": "viridisLite"
+    },
+    {
+      "Package": "vroom",
+      "Version": "1.7.1",
+      "_row": "vroom"
+    },
+    {
+      "Package": "withr",
+      "Version": "3.0.3",
+      "_row": "withr"
+    },
+    {
+      "Package": "XVector",
+      "Version": "0.54.0",
+      "_row": "XVector"
+    },
+    {
+      "Package": "yaml",
+      "Version": "2.3.12",
+      "_row": "yaml"
+    },
+    {
+      "Package": "yulab.utils",
+      "Version": "0.2.7",
+      "_row": "yulab.utils"
+    }
+  ]
+}

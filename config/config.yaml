@@ -1,0 +1,57 @@
+# GutFunction Atlas Configuration
+# Independent exploratory research prototype — not for clinical use.
+
+project:
+  name: "GutFunction Atlas"
+  random_seed: 42
+
+r_environment:
+  rscript_path: "C:/Program Files/R/R-4.6.2/bin/Rscript.exe"
+  user_library: "C:/Users/simi/AppData/Local/R/win-library/4.6"
+
+cohort:
+  # Selected empirically after Stage A metadata audit (results/reports/cohort_comparison_report.csv)
+  study_name: "YachidaS_2019"
+  body_site: "stool"
+  target_column: "study_condition"
+  positive_label: "CRC"
+  negative_label: "control"
+  required_control_disease: "healthy"
+  subject_id_col: "subject_id"
+  sample_id_col: "sample_id"
+  repeated_measures_strategy: "baseline_or_first_per_subject"
+
+preprocessing:
+  exclude_technical_pathways: true
+  technical_pathway_prefixes:
+    - "UNMAPPED"
+    - "UNINTEGRATED"
+  exclude_stratified_pathways: true
+  taxonomy_taxonomic_level: "species"
+  min_prevalence_fraction: 0.10
+  min_mean_abundance: 0.0
+  clr_pseudocount_strategy: "half_min_nonzero"
+
+statistics:
+  alpha: 0.05
+  fdr_method: "fdr_bh"
+  n_bootstrap: 500
+  permutations_permanova: 999
+
+modeling:
+  cv_folds: 5
+  cv_repeats: 3
+  test_size: 0.20
+  models:
+    - "logistic_regression"
+    - "random_forest"
+    - "hist_gradient_boosting"
+  scoring_primary: "roc_auc"
+  scoring_secondary: "average_precision"
+
+paths:
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  results_figures: "results/figures"
+  results_metrics: "results/metrics"
+  results_reports: "results/reports"

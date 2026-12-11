@@ -1,0 +1,87 @@
+study_name,n_samples,n_unique_subjects,n_missing_subject_id,has_repeated_measures,mean_samples_per_subject,n_study_conditions,study_condition_dist,disease_dist,pct_age_present,pct_gender_present,pct_bmi_present,pct_antibiotics_present,countries,age_categories,gene_families,marker_abundance,marker_presence,pathway_abundance,pathway_coverage,relative_abundance
+MetaCardis_2020_a,1831,1831,0,FALSE,1,5,control:642; T2D:550; IGT:275; CAD:269; HF:95,T2D:549; MS:365; IGT;MS:266; healthy:234; CAD;T2D:184; CAD:85,71.9,71.9,71.5,94.3,"FRA,DEU,DNK","adult,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+LifeLinesDeep_2016,1135,1135,0,FALSE,1,1,control:1135,healthy:1135,100,100,100,100,NLD,"adult,senior,schoolage",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+AsnicarF_2021,1098,1098,0,FALSE,1,1,control:1098,healthy:1098,100,100,99.9,100,"USA,GBR","adult,schoolage",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+ZeeviD_2015,900,900,0,FALSE,1,1,control:900,healthy:900,97.6,100,96.7,100,ISR,"adult,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+ShaoY_2019,1644,753,0,TRUE,2.18,1,control:1644,healthy:1644,98.5,94.5,0,87.2,GBR,"newborn,adult",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+YachidaS_2019,616,616,0,FALSE,1,4,CRC:258; control:251; adenoma:67; carcinoma_surgery_history:40,CRC:258; healthy:246; adenoma:67; carcinoma_surgery_history:40; few_polyps:5,100,100,99.8,0,JPN,"adult,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+SchirmerM_2016,471,471,0,FALSE,1,1,control:471,healthy:471,98.7,98.7,96.8,100,NLD,"adult,schoolage,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+JieZ_2017,385,385,0,FALSE,1,2,ACVD:214; control:171,ACVD:214; healthy:171,98.2,98.7,81.3,100,CHN,"senior,adult",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+QinJ_2012,363,363,0,FALSE,1,2,control:174; T2D:170; NA:19,healthy:193; T2D:170,94.8,94.8,94.8,100,CHN,"adult,senior,schoolage",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+VilaAV_2018,355,355,0,FALSE,1,1,IBD:355,IBD:355,0,100,0,0,NLD,adult,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+NielsenHB_2014,396,318,0,TRUE,1.25,2,control:248; IBD:148,healthy:248; IBD:148,97,100,100,44.7,"DNK,ESP","adult,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+MehtaRS_2018,928,308,0,TRUE,3.01,1,control:928,healthy:928,0,100,0,0,USA,adult,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+LeChatelierE_2013,292,292,0,FALSE,1,1,control:292,healthy:292,55.8,55.8,100,100,DNK,"adult,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+XieH_2016,250,250,0,FALSE,1,3,control:177; migraine:49; asthma:24,healthy:169; migraine:36; asthma:24; migraine;asthma:12; generic_diabetes:8; migraine;generic_diabetes:1,100,100,99.6,100,GBR,"adult,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+LiJ_2014,260,249,0,TRUE,1.04,4,IBD:140; T2D:79; T1D:31; control:10,IBD:103; T2D:79; IBD;perianal_fistula:37; T1D:31; healthy:10,95.4,95.4,95.4,0,"CHN,DNK,ESP","adult,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+QinN_2014,237,237,0,FALSE,1,2,cirrhosis:123; control:114,healthy:114; ascites;cirrhosis;hepatitis:55; cirrhosis;hepatitis:43; ascites;cirrhosis:9; cirrhosis:9; ascites;cirrhosis;hepatitis;schistosoma:3,100,100,100,100,CHN,"adult,senior,schoolage",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+VatanenT_2016,785,212,0,TRUE,3.7,17,control:615; otitis:107; bronchitis:18; respiratoryinf:13; pyelonephritis:6; infectiousgastroenteritis:5; fever:3; pneumonia:3; tonsillitis:3; cough:2; pyelonefritis:2; skininf:2; stomatitis:2; cystitis:1; salmonellosis:1; sepsis:1; suspinf:1,healthy:615; otitis:107; bronchitis:18; respiratoryinf:13; pyelonephritis:6; infectiousgastroenteritis:5,100,100,0,100,"FIN,RUS,EST","newborn,child",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+BackhedF_2015,400,200,0,TRUE,2,1,control:400,healthy:400,71.8,95.8,0,70.5,SWE,"newborn,adult,child",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+LiJ_2017,196,196,0,FALSE,1,3,hypertension:99; pre-hypertension:56; control:41,hypertension:155; healthy:41,0,0,0,100,CHN,adult,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+RubelMA_2020,175,175,0,FALSE,1,2,STH:89; control:86,STH:89; healthy:86,100,100,100,100,CMR,"schoolage,child,adult,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+BritoIL_2016,172,172,0,FALSE,1,1,control:172,healthy:172,100,100,0,0,FJI,"adult,schoolage,child,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+ZhuF_2020,171,171,0,FALSE,1,2,schizophrenia:90; control:81,schizophrenia:90; healthy:81,100,100,100,100,CHN,"adult,schoolage",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+LeeKA_2022,165,165,0,FALSE,1,1,melanoma:165,melanoma:130; melanoma;treatment_colitis:35,98.8,100,93.9,98.2,"ESP,GBR,NLD","adult,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+ZellerG_2014,156,156,0,FALSE,1,3,control:61; CRC:53; adenoma:42,healthy:61; CRC:53; adenoma:42,100,100,96.8,0,FRA,"senior,adult",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+FengQ_2015,154,154,0,FALSE,1,3,control:61; adenoma:47; CRC:46,healthy:16; adenoma;fatty_liver;hypertension:14; CRC:13; fatty_liver;hypertension:13; adenoma;fatty_liver:12; CRC;fatty_liver;hypertension:12,100,100,100,100,AUT,"adult,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+KarlssonFH_2013,145,145,0,FALSE,1,3,T2D:53; IGT:49; control:43,T2D:53; IGT:49; healthy:43,100,100,100,100,"SWE,DEU,FRA,NOR,DNK,SVK,HUN,EST,FIN,ISL",senior,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+HMP_2019_ibdmdb,1627,130,0,TRUE,12.52,2,IBD:1201; control:426,IBD:1201; healthy:426,98.8,100,78.3,100,USA,"adult,senior,child,schoolage",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+YuJ_2015,128,128,0,FALSE,1,2,CRC:74; control:54,CRC:45; healthy:38; CRC;T2D:29; T2D:16,100,100,99.2,100,CHN,"adult,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+WirbelJ_2018,125,125,0,FALSE,1,2,control:65; CRC:60,healthy:65; CRC:60,100,100,100,0,DEU,"adult,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+CosteaPI_2017,279,117,0,TRUE,2.38,1,control:279,healthy:279,81.4,82.4,60.2,0,"DEU,KAZ","adult,schoolage,child,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+KeohaneDM_2020,117,117,0,FALSE,1,1,control:117,healthy:117,100,100,99.1,100,IRL,"adult,senior,schoolage",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+PasolliE_2019,112,112,0,FALSE,1,1,control:112,healthy:112,100,100,100,100,MDG,"adult,schoolage,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+DhakanDB_2019,110,110,0,FALSE,1,1,control:110,healthy:110,100,100,97.3,100,IND,"adult,child,schoolage,senior,newborn",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+LiuW_2016,110,110,0,FALSE,1,1,control:110,healthy:110,0,0,0,0,MNG,adult,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+VogtmannE_2016,110,110,0,FALSE,1,2,control:52; CRC:52; NA:6,healthy:58; CRC:52,94.5,94.5,91.8,0,USA,"adult,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+NagySzakalD_2017,100,100,0,FALSE,1,2,control:50; ME/CFS:50,healthy:50; ME/CFS:50,100,100,100,100,USA,adult,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+VincentC_2016,229,98,0,TRUE,2.34,2,control:196; CDI:33,healthy:182; CDI;pneumonia:15; CDI:14; cellulitis:6; pneumonia:4; abdominalhernia:2,100,100,0,100,CAN,"senior,adult",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+ChengpingW_2017,97,97,0,FALSE,1,1,AS:97,RA:97,100,100,96.9,100,CHN,"adult,schoolage,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+DeFilippisF_2019,97,97,0,FALSE,1,1,control:97,healthy:97,100,100,100,0,ITA,adult,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+HMP_2012,147,95,0,TRUE,1.55,1,control:147,healthy:147,100,100,100,0,USA,"adult,schoolage",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+PehrssonE_2016,191,93,0,TRUE,2.05,1,control:191,healthy:191,100,98.4,0,0,"PER,SLV","adult,child,schoolage,newborn,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+LoombaR_2017,86,86,0,FALSE,1,3,fatty_liver:41; control:36; cirrhosis:9,fatty_liver:77; cirrhosis:9,0,0,0,0,USA,"adult,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+HanniganGD_2017,81,81,0,FALSE,1,3,control:28; CRC:27; adenoma:26,healthy:28; CRC:27; adenoma:26,100,100,98.8,100,"CAN,USA","adult,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+ThomasAM_2018a,80,80,0,FALSE,1,3,CRC:29; adenoma:27; control:24,adenoma:16; CRC:15; healthy:14; CRC;hypertension:8; hypercholesterolemia:5; adenoma;hypercholesterolemia:4,100,100,95,100,ITA,"senior,adult",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+ThomasAM_2019_c,80,80,0,FALSE,1,2,control:40; CRC:40,CRC:40; healthy:40,100,100,100,0,JPN,"senior,adult",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+YassourM_2018,271,80,0,TRUE,3.39,1,control:271,healthy:271,0,100,0,0,FIN,"newborn,adult",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+TettAJ_2019_a,68,68,0,FALSE,1,1,control:68,healthy:68,100,0,0,0,TZA,"adult,child,schoolage,newborn",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+YeZ_2018,65,65,0,FALSE,1,2,control:45; BD:20,healthy:45; BD:20,100,100,100,100,CHN,"adult,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+GuptaA_2019,60,60,0,FALSE,1,2,control:30; CRC:30,CRC:30; healthy:30,100,100,100,100,IND,"senior,adult",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+ThomasAM_2018b,60,60,0,FALSE,1,2,CRC:32; control:28,CRC:32; healthy:28,98.3,100,96.7,100,ITA,"adult,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+BedarfJR_2017,59,59,0,FALSE,1,2,PD:31; control:28,PD:31; healthy:28,98.3,76.3,76.3,100,DEU,"adult,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+HansenLBS_2018,207,58,0,TRUE,3.57,1,control:207,healthy:207,100,100,99.5,100,DNK,adult,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+Obregon-TitoAJ_2015,58,58,0,FALSE,1,1,control:58,healthy:58,98.3,98.3,87.9,0,"PER,USA","child,schoolage,adult",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+IaniroG_2022,165,57,0,TRUE,2.89,7,FMT:109; CDI:20; TKI_dependent_diarrhoea:16; donor:9; MDRB:5; control:3; IBD:3,CDI:94; TKI_dependent_diarrhoea:42; healthy:12; MDRB:11; IBD:6,35.8,0,0,100,ITA,"adult,senior,schoolage,child",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+LokmerA_2019,57,57,0,FALSE,1,1,control:57,healthy:57,100,100,98.2,0,CMR,"adult,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+ChuDM_2017,65,54,0,TRUE,1.2,1,control:65,healthy:54; chorioamnionitis:3; gestational_diabetes:3; gestational_diabetes;pre-eclampsia:3; pre-eclampsia:2,100,100,18.5,20,USA,"newborn,adult",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+IjazUZ_2017,94,50,0,TRUE,1.88,2,IBD:56; control:38,IBD:56; healthy:38,98.9,11.7,0,100,GBR,"schoolage,child,adult",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+TettAJ_2019_c,50,50,0,FALSE,1,1,control:50,healthy:50,98,96,0,0,ETH,"child,adult,newborn",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+FerrettiP_2018,118,46,0,TRUE,2.57,1,control:118,healthy:118,97.5,17.8,18.6,0,ITA,"newborn,adult",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+TettAJ_2019_b,44,44,0,FALSE,1,1,control:44,healthy:44,97.7,0,0,0,GHA,"adult,child,schoolage,newborn",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+LomanNJ_2013,42,42,0,FALSE,1,1,STEC:42,STEC:42,0,0,0,0,DEU,adult,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+SmitsSA_2017,40,40,0,FALSE,1,1,control:40,healthy:40,67.5,70,0,100,TZA,"child,adult,schoolage",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+FrankelAE_2017,39,39,0,FALSE,1,1,melanoma:39,melanoma;metastases_lung:11; melanoma;metastases_nodes:6; melanoma;metastases_liver:3; melanoma;metastases_lung;metastases_liver:3; melanoma;metastases_nodes;metastases_SQ:3; melanoma;metastases_lung;metastases_nodes:2,100,100,0,0,USA,"adult,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+MatsonV_2018,39,39,0,FALSE,1,1,melanoma:39,melanoma;metastases:39,0,0,0,0,USA,adult,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+RampelliS_2015,38,38,0,FALSE,1,1,control:38,healthy:38,100,100,0,0,"TZA,ITA","adult,child,schoolage,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+SankaranarayananK_2015,37,37,0,FALSE,1,2,T2D:19; control:18,T2D:19; healthy:18,100,100,100,100,USA,"adult,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+Bengtsson-PalmeJ_2015,70,35,0,TRUE,2,1,control:70,healthy:70,100,100,0,100,SWE,adult,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+HallAB_2017,259,32,0,TRUE,8.09,2,IBD:185; control:74,IBD:185; healthy:74,0,0,0,0,USA,adult,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+KaurK_2020,31,31,0,FALSE,1,1,control:31,healthy:31,100,100,100,100,IND,"adult,schoolage",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+BrooksB_2017,408,30,0,TRUE,13.6,2,premature_born:403; control:5,premature_born:403; healthy:5,100,98.8,0,0,USA,newborn,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+DavidLA_2015,47,30,0,TRUE,1.57,2,acute_diarrhoea:38; control:9,acute_diarrhoea:38; healthy:9,0,0,0,0,BGD,"child,adult",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+WampachL_2018,53,30,0,TRUE,1.77,1,control:53,healthy:53,100,100,0,100,LUX,"newborn,adult",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+HMP_2019_t2d,296,28,0,TRUE,10.57,3,IGT:239; control:46; T2D:11,IGT:164; IGT;respiratoryinf:75; healthy:42; T2D;respiratoryinf:9; respiratoryinf:4; T2D:2,100,100,0,0.7,USA,"adult,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+KieserS_2018,27,27,0,FALSE,1,2,acute_diarrhoea:18; control:9,acute_diarrhoea:18; healthy:9,0,0,0,0,BGD,child,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+PetersBA_2019,27,27,0,FALSE,1,1,melanoma:27,melanoma;metastases:16; melanoma;metastases;melanoma_surgery:11,100,100,100,100,USA,"senior,adult",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+GopalakrishnanV_2018,25,25,0,FALSE,1,1,melanoma:25,melanoma;metastases:25,0,0,0,0,USA,adult,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+RaymondF_2016,72,24,0,TRUE,3,2,cephalosporins:36; control:36,healthy:72,100,100,100,100,CAN,adult,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+Heitz-BuschartA_2016,53,20,0,TRUE,2.65,2,T1D:27; control:26,T1D:24; healthy:21; hepatitis:3; T1D;coeliac;irritable_bowel:3; CMV;coeliac;gestational_diabetes:2,100,100,88.7,100,LUX,"adult,child,schoolage",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+WindTT_2020,20,20,0,FALSE,1,1,melanoma:20,melanoma;metastases:20,100,100,90,0,NLD,"adult,senior",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+YassourM_2016,36,20,0,TRUE,1.8,1,control:36,healthy:36,0,0,0,0,KOR,adult,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+KosticAD_2015,120,19,0,TRUE,6.32,2,control:89; T1D:31,healthy:89; T1D:31,100,100,0,0,"FIN,EST","child,newborn",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+LouisS_2016,92,16,0,TRUE,5.75,1,control:92,healthy:92,0,0,0,100,DEU,adult,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+LiSS_2016,55,15,0,TRUE,3.67,3,FMT:40; metabolic_syndrome:10; control:5,metabolic_syndrome:50; healthy:5,0,100,0,100,NLD,adult,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+RosaBA_2018,24,14,0,TRUE,1.71,2,STH:19; control:5,STH:19; healthy:5,0,0,0,0,"IDN,LBR",adult,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+AsnicarF_2017,16,10,0,TRUE,1.6,1,control:16,healthy:16,50,100,0,0,ITA,"newborn,child,adult",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+OlmMR_2017,37,2,0,TRUE,18.5,1,premature_born:37,premature_born:37,100,0,0,100,USA,newborn,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE

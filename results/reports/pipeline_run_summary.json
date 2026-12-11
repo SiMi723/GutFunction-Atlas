@@ -1,0 +1,8 @@
+{
+  "cv_strategy": "RepeatedStratifiedKFold(n_splits=5, n_repeats=3) on independent subjects",
+  "best_combined_model": "hist_gradient_boosting",
+  "n_tax_filtered": 205,
+  "n_pw_filtered": 409,
+  "n_diff_tax_fdr05": 24,
+  "n_diff_pw_fdr05": 0
+}

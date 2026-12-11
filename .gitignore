@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# R
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj.user
+renv/library/
+renv/local/
+renv/staging/
+
+# Large raw / processed metagenomic matrices (reproducible via scripts)
+data/raw/*.rds
+data/raw/*.rda
+data/raw/*.csv
+data/raw/*.tsv
+data/raw/*.parquet
+data/processed/*.parquet
+data/processed/*.csv
+data/processed/*.pkl
+!data/README.md
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# ExperimentHub cache
+ExperimentHub/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Raw sequencing data
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.sam
+
+# Local Python environments
+.env_/
+
